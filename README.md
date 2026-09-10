@@ -1,9 +1,14 @@
 # Deropo Button Sender
 
-- Rebranding ID: 67aedb6284e33733ce6bfb6c
-- User ID: 66dacf42433b890a5b7420f5
-- App name: Deropo Button Sender
-- Product name: Button Sender
+Deropo Button Sender by Deropo Button Sender.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/5ceb183c-9419-45fc-bfa7-f2ca503bbb1b.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/5ceb183c-9419-45fc-bfa7-f2ca503bbb1b.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/deropo-marketing/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **Deropo Button Sender** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/deropo-marketing/releases/latest) and reinstall.
